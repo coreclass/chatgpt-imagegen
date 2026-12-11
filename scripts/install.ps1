@@ -13,7 +13,7 @@ $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 
 # GitHub에 올린 뒤 'irm ... | iex' 한 줄 설치를 쓰려면 아래 값을 본인 저장소로 바꾸세요.
-$RepoSlug = 'perform9347-stack/chatgpt-imagegen'
+$RepoSlug = 'coreclass/chatgpt-imagegen'
 $Branch   = 'main'
 
 $SkillName = 'chatgpt-imagegen'
@@ -95,7 +95,7 @@ if ($PSScriptRoot) {
     if (Test-Path (Join-Path $root 'SKILL.md')) { $Src = $root }
 }
 if (-not $Src) {
-    if ($RepoSlug -like 'perform9347-stack/*') { Die "SKILL.md를 찾을 수 없습니다. 저장소를 내려받은 폴더에서 실행하세요." }
+    if ($RepoSlug -like 'coreclass/*') { Die "SKILL.md를 찾을 수 없습니다. 저장소를 내려받은 폴더에서 실행하세요." }
     $tmp = Join-Path $env:TEMP "chatgpt-imagegen-$([guid]::NewGuid())"
     New-Item -ItemType Directory -Force $tmp | Out-Null
     $zip = Join-Path $tmp 'repo.zip'

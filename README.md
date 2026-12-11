@@ -48,7 +48,7 @@ chatgpt-imagegen/
 - **Git이 없을 때:** 이 페이지 위쪽의 초록색 **Code → Download ZIP**을 누른 뒤 압축을 풉니다.
 - **Git이 있을 때:**
   ```bash
-  git clone https://github.com/perform9347-stack/chatgpt-imagegen.git
+  git clone https://github.com/coreclass/chatgpt-imagegen.git
   cd chatgpt-imagegen
   ```
 

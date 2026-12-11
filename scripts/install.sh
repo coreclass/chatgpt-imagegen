@@ -9,7 +9,7 @@
 set -uo pipefail
 
 # GitHub에 올린 뒤 'curl ... | bash' 한 줄 설치를 쓰려면 아래 값을 본인 저장소로 바꾸세요.
-REPO_SLUG="perform9347-stack/chatgpt-imagegen"
+REPO_SLUG="coreclass/chatgpt-imagegen"
 BRANCH="main"
 
 SKILL_NAME="chatgpt-imagegen"
@@ -96,7 +96,7 @@ ROOT="$(cd "$SCRIPT_DIR/.." 2>/dev/null && pwd)"
 if [ -f "$ROOT/SKILL.md" ]; then
   SRC="$ROOT"
 else
-  case "$REPO_SLUG" in perform9347-stack/*) die "SKILL.md를 찾을 수 없습니다. 저장소를 내려받은 폴더에서 실행하세요.";; esac
+  case "$REPO_SLUG" in coreclass/*) die "SKILL.md를 찾을 수 없습니다. 저장소를 내려받은 폴더에서 실행하세요.";; esac
   TMP="$(mktemp -d)"
   curl -fsSL "https://github.com/$REPO_SLUG/archive/refs/heads/$BRANCH.tar.gz" | tar -xz -C "$TMP" || die "GitHub에서 내려받지 못했습니다."
   SRC="$(find "$TMP" -maxdepth 2 -name SKILL.md -print -quit | xargs dirname 2>/dev/null)"

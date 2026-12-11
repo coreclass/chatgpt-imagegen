@@ -48,7 +48,7 @@ chatgpt-imagegen/
 - **Without Git:** click the green **Code → Download ZIP** button and unzip it.
 - **With Git:**
   ```bash
-  git clone https://github.com/perform9347-stack/chatgpt-imagegen.git
+  git clone https://github.com/coreclass/chatgpt-imagegen.git
   cd chatgpt-imagegen
   ```
 
